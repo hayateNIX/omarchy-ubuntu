@@ -1,0 +1,17 @@
+# Omarchy upstream
+omarchy/
+
+# Logs
+*.log
+
+# Temporary
+*.tmp
+*.bak
+
+# Editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
